@@ -1,0 +1,180 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+font-family: 'Poppins', sans-serif;
+scroll-behavior: smooth;
+background-color: #000;
+}
+
+header {
+color: white;
+height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+flex-direction: column;
+position: relative;
+}
+
+.navbar-brand{
+  color: #a52a5a !important;
+  font-weight: 600;
+}
+
+.nav-link:hover{
+  text-decoration: underline;
+  font-weight: 400;
+  color: #a52a5a !important
+  
+}
+
+header h1 {
+font-size: 3rem;
+font-weight: 700;
+}
+
+header h2 {
+font-size: 1.5rem;
+margin-bottom: 20px;
+}
+
+.text-warning{
+  color: #e75480 !important;
+}
+
+.btn-custom {
+background: #d6a6c1;
+color: white;
+border-radius: 30px;
+padding: 10px 20px;
+text-decoration: none;
+}
+
+.progress{
+  margin-bottom: 20px;
+  height: 20px;
+  border-radius: 10px;
+}
+
+.progress-bar{
+  background-color: #e75480;
+  transition: width 1s ease-in-out;
+}
+
+.text-center{
+  color: #ff1493;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.para{
+  display: flex;
+  align-content:center;
+  text-align: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 15px;
+}
+
+.skills-progress{
+  margin: 10px;
+  padding: 10px;
+  gap: 2px;
+}
+
+.project-cards{
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  grid-template-columns: repeat(3, 2fr);
+  gap: 20px;
+  padding: 20px;
+  margin: auto;
+}
+
+.card-title{
+  color: #a52a5a;
+  font-weight: 600;
+}
+
+.card-text{
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  text-align: justify;
+  font-size: 12px;
+}
+
+.btn{
+  background-color: #e75480;
+  border: none;
+}
+
+.portfolio img { 
+border-radius: 10px;
+width: 100%;
+height: auto;
+transition: transform 0.3s;
+}
+
+.portfolio .card:hover {
+transform: scale(1.05);
+}
+
+.navbar {
+background: rgba(0, 0, 0, 0.7) !important;
+}
+
+.navbar .nav-link{
+color: white;
+}
+
+.footer {
+background: #000; /* soft pastel pink */
+text-align: center;
+padding: 30px 20px;
+}
+
+.footer-icons {
+margin-bottom: 15px;
+}
+
+.footer-icons a {
+display: inline-block;
+margin: 0 10px;
+width: 40px;
+height: 40px;
+line-height: 40px;
+border-radius: 50%;
+background: #fff;
+color: #e75480; /* feminine pink */
+font-size: 18px;
+transition: all 0.3s ease;
+}
+
+/* .footer-icons a:hover {
+background: #e75480;
+} */
+
+.footer-copy {
+font-size: 14px;
+color: #555;
+}
+
+
+@media(max-width: 900px) {
+  .project-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 600px) {
+  .project-cards {
+    grid-template-columns: repeat(1fr);
+  }
+}
